@@ -2,7 +2,7 @@ Zanpakuto Bleach ⚔️
 
 Generator Zanpakuto bertema anime Bleach, dibuat pakai HTML, CSS, dan JavaScript. Tulis namamu, lalu lihat pedang rohmu.
 
-🔗 Coba di sini: https://muqorobin298-lab.github.io/Zanpakuto-Bleach/
+🔗 Coba di sini: https://muqorobin298-lab.github.io/Zanpakuto-Bleach-/
 
 Fitur
 Nama Zanpakuto, arti, dan elemen (api, air, angin, es, petir, bayangan, cahaya, bunga)
